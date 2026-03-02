@@ -1,0 +1,50 @@
+{
+  "name": "create-drew-app",
+  "version": "2.0.0",
+  "description": "A modern CLI tool for scaffolding Next.js web applications with tRPC, Prisma, and Clerk - built on create-next-app",
+  "type": "module",
+  "main": "cli.js",
+  "bin": {
+    "create-drew-app": "./cli.js",
+    "cda": "./cli.js"
+  },
+  "files": [
+    "cli.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node cli.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cli",
+    "scaffold",
+    "generator",
+    "react",
+    "nextjs",
+    "typescript",
+    "trpc",
+    "prisma",
+    "clerk",
+    "auth",
+    "create-app",
+    "create-next-app"
+  ],
+  "author": "Drew Sepeczi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/drewsephski/create-drew-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/drewsephski/create-drew-app/issues"
+  },
+  "homepage": "https://github.com/drewsephski/create-drew-app#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.0.1"
+  }
+}
